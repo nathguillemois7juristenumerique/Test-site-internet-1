@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Un guide clair et accessible des principaux textes européens du droit du numérique : RGPD, AI Act, NIS 2 et autres règlements et directives.">
+    <title>Droit du numérique — Guide clair des textes européens</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#accueil" aria-label="Droit du numérique, retour à l’accueil">
+          <span class="brand-mark" aria-hidden="true">DN</span>
+          <span>Droit du numérique</span>
+        </a>
+        <nav aria-label="Navigation principale">
+          <a href="#textes">Textes</a>
+          <a href="#methode">Méthode</a>
+          <a href="#glossaire">Glossaire</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <section class="hero" id="accueil" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <p class="eyebrow">Guide pédagogique · Union européenne</p>
+          <h1 id="hero-title">Le droit du numérique, <span>en clair.</span></h1>
+          <p class="hero-text">Découvrez les textes qui encadrent vos données, l’intelligence artificielle, la cybersécurité et les services en ligne, avec des explications simples et des sources officielles.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#textes">Explorer les textes</a>
+            <a class="button button-outline" href="#methode">Comprendre la méthode</a>
+          </div>
+          <ul class="hero-facts" aria-label="Contenu du guide">
+            <li><strong>10</strong> textes repérés</li>
+            <li><strong>3</strong> étapes de lecture</li>
+            <li><strong>EUR-Lex</strong> sources officielles</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="textes" aria-labelledby="textes-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-kicker">Répertoire</p>
+            <h2 id="textes-title">Les textes essentiels</h2>
+            <p>Recherchez un sujet ou filtrez les textes par type d’acte juridique.</p>
+          </div>
+
+          <div class="toolbar">
+            <label for="search">Rechercher dans les textes</label>
+            <input id="search" type="search" placeholder="Ex. données, intelligence artificielle, cybersécurité…" autocomplete="off">
+            <div class="filters" role="group" aria-label="Filtrer par type de texte">
+              <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">Tous</button>
+              <button class="filter-button" type="button" data-filter="reglement" aria-pressed="false">Règlements</button>
+              <button class="filter-button" type="button" data-filter="directive" aria-pressed="false">Directives</button>
+            </div>
+          </div>
+
+          <p class="result-count" id="result-count" role="status" aria-live="polite">10 textes affichés</p>
+
+          <div class="card-grid" id="card-grid">
+            <article class="text-card" data-type="reglement">
+              <div class="card-meta"><span class="badge">Règlement</span><span>2016</span></div>
+              <h3>RGPD</h3>
+              <p class="legal-reference">Règlement (UE) 2016/679</p>
+              <p>Protège les données personnelles et encadre leur collecte, leur utilisation et leur partage.</p>
+              <p class="key-idea"><strong>À retenir :</strong> des droits d’information, d’accès, de rectification et d’effacement.</p>
+              <a class="card-link" href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679" target="_blank" rel="noopener noreferrer" aria-label="Consulter le RGPD sur EUR-Lex, nouvel onglet">Texte officiel <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="text-card" data-type="reglement">
+              <div class="card-meta"><span class="badge">Règlement</span><span>2024</span></div>
+              <h3>AI Act</h3>
+              <p class="legal-reference">Règlement (UE) 2024/1689</p>
+              <p>Classe les systèmes d’intelligence artificielle selon leur niveau de risque.</p>
+              <p class="key-idea"><strong>À retenir :</strong> des obligations renforcées pour les usages à haut risque.</p>
+              <a class="card-link" href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689" target="_blank" rel="noopener noreferrer" aria-label="Consulter l’AI Act sur EUR-Lex, nouvel onglet">Texte officiel <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="text-card" data-type="directive">
+              <div class="card-meta"><span class="badge">Directive</span><span>2022</span></div>
+              <h3>NIS 2</h3>
+              <p class="legal-reference">Directive (UE) 2022/2555</p>
+              <p>Renforce la cybersécurité des entités essentielles et importantes dans l’Union européenne.</p>
+              <p class="key-idea"><strong>À retenir :</strong> des mesures de gestion des risques et des obligations de notification.</p>
+              <a class="card-link" href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022L2555" target="_blank" rel="noopener noreferrer" aria-label="Consulter NIS 2 sur EUR-Lex, nouvel onglet">Texte officiel <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="text-card" data-type="reglement">
+              <div class="card-meta"><span class="badge">Règlement</span><span>2022</span></div>
+              <h3>DSA</h3>
+              <p class="legal-reference">Règlement (UE) 2022/2065</p>
+              <p>Encadre les services intermédiaires et les très grandes plateformes en ligne.</p>
+              <p class="key-idea"><strong>À retenir :</strong> de la modération, de la transparence et une meilleure protection des utilisateurs.</p>
+              <a class="card-link" href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022R2065" target="_blank" rel="noopener noreferrer" aria-label="Consulter le DSA sur EUR-Lex, nouvel onglet">Texte officiel <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="text-card" data-type="reglement">
+              <div class="card-meta"><span class="badge">Règlement</span><span>2022</span></div>
+              <h3>DMA</h3>
+              <p class="legal-reference">Règlement (UE) 2022/1925</p>
+              <p>Encadre les grands contrôleurs d’accès, appelés gatekeepers, pour préserver une concurrence ouverte.</p>
+              <p class="key-idea"><strong>À retenir :</strong> de l’interopérabilité et de pratiques plus équitables.</p>
+              <a class="card-link" href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022R1925" target="_blank" rel="noopener noreferrer" aria-label="Consulter le DMA sur EUR-Lex, nouvel onglet">Texte officiel <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="text-card" data-type="reglement">
+              <div class="card-meta"><span class="badge">Règlement</span><span>2023</span></div>
+              <h3>Data Act</h3>
+              <p class="legal-reference">Règlement (UE) 2023/2854</p>
+              <p>Facilite l’accès et le partage des données issues de produits connectés et de services.</p>
+              <p class="key-idea"><strong>À retenir :</strong> des règles sur l’accès aux données et le changement de fournisseur de cloud.</p>
+              <a class="card-link" href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32023R2854" target="_blank" rel="noopener noreferrer" aria-label="Consulter le Data Act sur EUR-Lex, nouvel onglet">Texte officiel <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="text-card" data-type="reglement">
+              <div class="card-meta"><span class="badge">Règlement</span><span>2022</span></div>
+              <h3>Data Governance Act</h3>
+              <p class="legal-reference">Règlement (UE) 2022/868</p>
+              <p>Favorise la confiance et la réutilisation de certaines données publiques ou protégées.</p>
+              <p class="key-idea"><strong>À retenir :</strong> l’encadrement des intermédiaires de données et des espaces de données.</p>
+              <a class="card-link" href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022R0868" target="_blank" rel="noopener noreferrer" aria-label="Consulter le Data Governance Act sur EUR-Lex, nouvel onglet">Texte officiel <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="text-card" data-type="reglement">
+              <div class="card-meta"><span class="badge">Règlement</span><span>2024</span></div>
+              <h3>Cyber Resilience Act</h3>
+              <p class="legal-reference">Règlement (UE) 2024/2847</p>
+              <p>Impose des exigences de cybersécurité aux produits comportant des éléments numériques.</p>
+              <p class="key-idea"><strong>À retenir :</strong> la sécurité dès la conception et pendant tout le cycle de vie du produit.</p>
+              <a class="card-link" href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R2847" target="_blank" rel="noopener noreferrer" aria-label="Consulter le Cyber Resilience Act sur EUR-Lex, nouvel onglet">Texte officiel <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="text-card" data-type="directive">
+              <div class="card-meta"><span class="badge">Directive</span><span>2002</span></div>
+              <h3>Directive ePrivacy</h3>
+              <p class="legal-reference">Directive 2002/58/CE</p>
+              <p>Complète le RGPD pour les communications électroniques, les cookies et le suivi en ligne.</p>
+              <p class="key-idea"><strong>À retenir :</strong> la confidentialité des communications et le consentement lorsque requis.</p>
+              <a class="card-link" href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002L0058" target="_blank" rel="noopener noreferrer" aria-label="Consulter la directive ePrivacy sur EUR-Lex, nouvel onglet">Texte officiel <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="text-card" data-type="directive">
+              <div class="card-meta"><span class="badge">Directive</span><span>2019</span></div>
+              <h3>Directive DSM</h3>
+              <p class="legal-reference">Directive (UE) 2019/790</p>
+              <p>Modernise le droit d’auteur pour le marché unique numérique.</p>
+              <p class="key-idea"><strong>À retenir :</strong> des règles sur les exceptions, la rémunération des ayants droit et le partage de contenus.</p>
+              <a class="card-link" href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019L0790" target="_blank" rel="noopener noreferrer" aria-label="Consulter la directive DSM sur EUR-Lex, nouvel onglet">Texte officiel <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+
+          <div class="no-results" id="no-results" hidden>
+            <p>Aucun texte ne correspond à votre recherche.</p>
+            <button class="button button-primary" id="reset-filters" type="button">Réinitialiser la recherche</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section method-section" id="methode" aria-labelledby="methode-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-kicker">Méthode de lecture</p>
+            <h2 id="methode-title">Comment utiliser ce guide ?</h2>
+            <p>Trois étapes pour passer d’un nom de texte à une compréhension de base.</p>
+          </div>
+          <div class="method-grid">
+            <article>
+              <span class="step-number" aria-hidden="true">1</span>
+              <h3>Repérer</h3>
+              <p>Choisissez un texte ou un thème à partir du répertoire et de la recherche.</p>
+            </article>
+            <article>
+              <span class="step-number" aria-hidden="true">2</span>
+              <h3>Comprendre</h3>
+              <p>Lisez le résumé et le point essentiel pour identifier l’objet du texte.</p>
+            </article>
+            <article>
+              <span class="step-number" aria-hidden="true">3</span>
+              <h3>Vérifier</h3>
+              <p>Consultez le texte officiel sur EUR-Lex pour les dispositions exactes et leur version à jour.</p>
+            </article>
+          </div>
+          <aside class="note" aria-labelledby="note-title">
+            <h3 id="note-title">Un guide, pas un avis juridique</h3>
+            <p>Ce site propose un premier niveau de compréhension. Pour une situation concrète, consultez un professionnel du droit et les versions officielles des textes.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="glossaire" aria-labelledby="glossaire-title">
+        <div class="container narrow-container">
+          <div class="section-heading">
+            <p class="section-kicker">Lexique</p>
+            <h2 id="glossaire-title">Glossaire essentiel</h2>
+            <p>Des définitions simples pour suivre le guide.</p>
+          </div>
+          <div class="glossary-list">
+            <details>
+              <summary>Donnée personnelle</summary>
+              <p>Toute information qui permet d’identifier directement ou indirectement une personne physique.</p>
+            </details>
+            <details>
+              <summary>Traitement de données</summary>
+              <p>Toute opération réalisée sur des données : collecte, enregistrement, organisation, conservation, utilisation, transmission ou effacement.</p>
+            </details>
+            <details>
+              <summary>Système d’IA à haut risque</summary>
+              <p>Un système d’intelligence artificielle présent dans des usages pouvant affecter la sécurité ou les droits fondamentaux, soumis à des obligations particulières.</p>
+            </details>
+            <details>
+              <summary>Cybersécurité</summary>
+              <p>L’ensemble des mesures destinées à protéger les réseaux, les systèmes et les données contre les incidents et les attaques.</p>
+            </details>
+            <details>
+              <summary>Interopérabilité</summary>
+              <p>La capacité de systèmes ou de services différents à fonctionner ensemble et à échanger des informations de manière efficace.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p><strong>Droit du numérique</strong> · Guide pédagogique en français</p>
+        <p>Sources officielles : <a href="https://eur-lex.europa.eu/" target="_blank" rel="noopener noreferrer" aria-label="Consulter EUR-Lex, nouvel onglet">EUR-Lex <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </footer>
+  </body>
+</html>
